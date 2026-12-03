@@ -1,0 +1,89 @@
+{
+  "name": "herdr-remote-android",
+  "version": "0.2.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "start:clear": "expo start --dev-client --clear",
+    "android": "expo run:android",
+    "prebuild:play": "cross-env APP_FLAVOR=play node scripts/configure-flavor.cjs && node scripts/generate-plugin-bundle.cjs && node scripts/generate-xterm-web-bundle.cjs && expo prebuild --platform android",
+    "prebuild:dev": "cross-env APP_FLAVOR=play EAS_BUILD_PROFILE=development node scripts/configure-flavor.cjs && node scripts/generate-plugin-bundle.cjs && node scripts/generate-xterm-web-bundle.cjs && expo prebuild --platform android",
+    "prebuild:fdroid": "cross-env APP_FLAVOR=fdroid node scripts/configure-flavor.cjs && node scripts/generate-plugin-bundle.cjs && node scripts/generate-xterm-web-bundle.cjs && expo prebuild --platform android",
+    "eas-build-post-install": "node scripts/configure-flavor.cjs && node scripts/generate-plugin-bundle.cjs && node scripts/generate-xterm-web-bundle.cjs",
+    "plugin:bundle": "node scripts/generate-plugin-bundle.cjs",
+    "xterm:bundle": "node scripts/generate-xterm-web-bundle.cjs",
+    "build:play": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-play.ps1",
+    "build:play:preview": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-play-preview.ps1",
+    "build:fdroid:preview": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-fdroid-preview.ps1",
+    "build:fdroid": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-fdroid.ps1",
+    "build:play:unix": "sh scripts/build-play.sh",
+    "build:play:preview:unix": "sh scripts/build-play-preview.sh",
+    "build:fdroid:preview:unix": "sh scripts/build-fdroid-preview.sh",
+    "build:fdroid:unix": "sh scripts/build-fdroid.sh",
+    "update:play:preview": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/update-play-preview.ps1",
+    "update:play:preview:unix": "sh scripts/update-play-preview.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@osuki-dev/react-native-ssh": "0.3.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/netinfo": "12.0.1",
+    "@tanstack/react-query": "^5.90.12",
+    "@xterm/xterm": "^6.0.0",
+    "base64-js": "^1.5.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "expo": "~57.0.22",
+    "expo-application": "~57.0.3",
+    "expo-build-properties": "~57.0.23",
+    "expo-constants": "~57.0.23",
+    "expo-crypto": "~57.0.4",
+    "expo-dev-client": "~57.0.21",
+    "expo-file-system": "~57.0.7",
+    "expo-localization": "~57.0.2",
+    "expo-notifications": "~57.0.25",
+    "expo-router": "~57.0.30",
+    "expo-secure-store": "~57.0.4",
+    "expo-splash-screen": "~57.0.11",
+    "expo-status-bar": "~57.0.1",
+    "expo-system-ui": "~57.0.4",
+    "expo-updates": "~57.0.27",
+    "i18next": "^25.6.0",
+    "lucide-react-native": "^1.70.0",
+    "nativewind": "4.2.7",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "react-i18next": "^16.3.5",
+    "react-native": "0.86.0",
+    "react-native-gesture-handler": "~2.32.0",
+    "react-native-nitro-modules": "0.36.5",
+    "react-native-pager-view": "8.0.2",
+    "react-native-reanimated": "~4.5.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "~4.26.0",
+    "react-native-svg": "15.15.4",
+    "react-native-webview": "13.16.1",
+    "react-native-worklets": "~0.10.1",
+    "tailwind-merge": "^3.3.1",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@react-native-reusables/cli": "0.7.1",
+    "@types/react": "~19.2.0",
+    "babel-preset-expo": "~57.0.17",
+    "cross-env": "^7.0.3",
+    "tailwindcss": "^3.4.19",
+    "typescript": "~5.9.2"
+  },
+  "expo": {
+    "autolinking": {
+      "nativeModulesDir": "./modules",
+      "android": {
+        "exclude": [
+          "expo-dev-client"
+        ]
+      }
+    }
+  }
+}

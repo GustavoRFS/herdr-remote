@@ -1,0 +1,6 @@
+<resources>
+  <string name="alert_channel">Alertas dos agentes Herdr</string>
+  <string name="alert_blocked_title">Um agente precisa da sua atenção</string>
+  <string name="alert_done_title">Um agente concluiu</string>
+  <string name="alert_body">Um terminal está aguardando uma ação.</string>
+</resources>

@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Herdr Remote",
+    "slug": "herdr-remote",
+    "scheme": "herdr-remote",
+    "version": "0.2.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "android": {
+      "package": "dev.herdr.remote",
+      "versionCode": 2,
+      "permissions": ["INTERNET", "FOREGROUND_SERVICE", "FOREGROUND_SERVICE_SPECIAL_USE", "POST_NOTIFICATIONS", "WAKE_LOCK"]
+    },
+    "plugins": ["expo-router", "expo-secure-store", "expo-localization"],
+    "experiments": { "typedRoutes": true }
+  }
+}

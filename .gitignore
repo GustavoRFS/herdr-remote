@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+!/modules/*/android/
+!/modules/*/android/**
+*.jks
+*.keystore
+*.pem
+.env*
+!.env.example
+npm-debug.log*

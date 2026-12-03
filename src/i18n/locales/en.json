@@ -1,0 +1,35 @@
+{
+  "app": { "name": "Herdr Remote", "subtitle": "Control your Herdr terminals remotely" },
+  "common": {
+    "continue": "Continue", "cancel": "Cancel", "save": "Save", "remove": "Remove",
+    "back": "Back", "settings": "Settings", "loading": "Loading…", "later": "Not now",
+    "install": "Install", "update": "Update", "connected": "Connected", "disconnected": "Disconnected"
+  },
+  "onboarding": {
+    "languageTitle": "Choose your language", "languageDescription": "You can change this later in Settings.",
+    "themeTitle": "Choose a theme", "themeDescription": "Colors follow the Herdr TUI palettes.",
+    "themeHint": "Catppuccin is recommended. Appearance can follow your system.",
+    "notificationsTitle": "How do you want alerts?", "notificationsDescription": "You can change this choice later.",
+    "start": "Get started"
+  },
+  "notifications": {
+    "channel": "Herdr agent alerts",
+    "fcm": "FCM push", "fcmDescription": "Available in the Play Store build through Expo Push Service.",
+    "unifiedPush": "UnifiedPush", "unifiedPushDescription": "Choose a compatible distributor in the F-Droid build.",
+    "local": "Local notifications", "localDescription": "Your phone polls servers over SSH. It requires a foreground service and uses more battery.",
+    "disabled": "Disabled", "disabledDescription": "Do not send agent alerts.",
+    "batteryTitle": "Improve monitoring continuity", "batterySettings": "Open battery settings", "batteryDescription": "For local monitoring, we recommend removing this app's battery optimizations. You can also enable Wake Lock; it keeps the processor awake and uses more energy. Wake Lock is optional and off by default.",
+    "wakeLock": "Keep processor awake (Wake Lock)", "monitoring": "Local monitoring is active", "monitoringDescription": "The app is monitoring Herdr terminals over SSH.", "monitoringStopped": "Local monitoring is stopped.", "startMonitoring": "Start monitoring", "stopMonitoring": "Stop monitoring", "localStartLater": "After adding each computer, connect once and trust its SSH host key. Then you can start monitoring in Settings.", "permissionRequired": "Allow notifications to use local monitoring.", "serviceStartFailed": "The monitoring service did not start. Check notification permissions and try again.", "setupFailed": "Could not configure notifications.", "modeSaved": "Preference saved", "pendingHosts": "Could not update {{count}} computer(s) now. Settings will sync when you connect again.", "agentBlockedTitle": "An agent needs your attention", "agentDoneTitle": "An agent finished", "agentStatusBody": "{{workspace}} · {{pane}}"
+  },
+  "connections": {
+    "title": "Connections", "emptyTitle": "No connections yet", "emptyDescription": "Add a computer running Herdr and connect over your LAN, VPN, or Tailscale.",
+    "add": "Add computer", "newTitle": "New SSH connection", "name": "Name", "host": "Host or IP address", "port": "Port", "username": "Username", "auth": "Authentication", "password": "Password", "privateKey": "OpenSSH private key", "passphrase": "Key passphrase (optional)", "saveConnect": "Save connection", "invalid": "Enter a name, host, username, and credential.",
+    "hostKeyTitle": "Verify this server's identity", "hostKeyDescription": "Compare this fingerprint with the computer's key. Trust it only if you recognize the server.", "trustHost": "Trust and connect", "changedKey": "This host's key changed. The connection was blocked until you confirm its new identity.",
+    "unsupported": "This computer needs Herdr 0.9.5 or newer.", "workspaces": "Workspaces", "noWorkspaces": "Herdr returned no workspaces.", "noTabs": "Herdr returned no tabs for this workspace.", "addFirst": "Add connection", "reorder": "Hold and drag to reorder"
+  },
+  "settings": { "systemAppearance": "System appearance", "enabled": "On", "manual": "Manual", "dark": "Dark", "light": "Light", "terminalRendererTitle": "Terminal renderer", "xtermRenderer": "xterm.js (WebView)", "xtermRendererDescription": "Full ANSI terminal emulation in a bundled local WebView.", "nativeRenderer": "Native React Native grid", "nativeRendererDescription": "Draw terminal rows and ANSI styles with React Native.", "terminalFontDecrease": "Decrease terminal font size", "terminalFontIncrease": "Increase terminal font size", "versionInfo": "Version {{version}} (build {{build}})" },
+  "updates": { "title": "Update available", "message": "A new version of the app is available. Install it now?", "installing": "Downloading and installing the update…", "failed": "The update could not be installed. Check your connection and try again." },
+  "workspace": { "tabs": "Tabs", "panes": "Terminals", "refresh": "Refresh", "attention": "Needs attention", "working": "Working", "done": "Done", "idle": "Idle", "sendPrompt": "Send agent prompt", "sendText": "Send text", "send": "Send", "promptPlaceholder": "Write a prompt for the agent…", "terminalPlaceholder": "Send text to the terminal…", "previous": "Previous terminal", "next": "Next terminal", "terminalCount": "Terminal {{current}} of {{total}}", "releaseControl": "Give control to the computer", "resumeControl": "Resume control in the app", "openKeyboard": "Open keyboard", "backspace": "Backspace", "addShortcut": "Add key", "shortcutKey": "Key (one letter or symbol)", "shortcutLabel": "Button label (optional)", "shortcutModifiers": "Modifiers", "shortcutAdd": "Add", "shortcutCancel": "Cancel", "shortcutInvalid": "Choose a letter from A to Z to use with Ctrl.", "removeShortcutTitle": "Remove custom button?", "shortcutRemove": "Remove", "removeShortcutHint": "Long-press to remove this custom button.", "computerShort": "PC", "appShort": "App", "arrowKeys": { "up": "Arrow up", "down": "Arrow down", "left": "Arrow left", "right": "Arrow right" }, "direction": { "left": "Terminal on the left", "right": "Terminal on the right", "up": "Terminal above", "down": "Terminal below" } },
+  "plugin": { "title": "Enable notifications on this computer?", "missing": "To send push notifications, Herdr needs an alert plugin on this computer. It runs only when an event happens and does not stay resident.", "outdated": "The installed alert plugin is out of date. Update it to keep receiving push notifications on this phone.", "dataHandling": "Installing copies the plugin and registers this phone's token or endpoint and delivery keys on this computer. SSH passwords stay on Android. To remove this registration, change notification mode and connect again.", "install": "Install plugin", "updated": "The alert plugin was updated.", "failed": "The plugin could not be installed." },
+  "errors": { "connection": "Could not connect. Check the address, port, network, and credentials.", "sshNative": "The native SSH module is unavailable. Install a development or store build.", "remote": "The computer returned an error: {{message}}", "network": "The computer is unreachable. Saved data is shown as stale." }
+}

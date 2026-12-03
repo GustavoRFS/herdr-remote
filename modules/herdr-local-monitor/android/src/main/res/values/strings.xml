@@ -1,0 +1,4 @@
+<resources>
+  <string name="channel_monitoring">Herdr local monitoring</string>
+  <string name="channel_alerts">Herdr agent alerts</string>
+</resources>

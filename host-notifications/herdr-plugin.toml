@@ -1,0 +1,10 @@
+id = "dev.herdr.remote-notify"
+name = "Herdr Remote Notifications"
+version = "0.1.0"
+min_herdr_version = "0.9.5"
+description = "Sends generic agent attention alerts to opted-in mobile devices"
+platforms = ["linux", "macos", "windows"]
+
+[[events]]
+on = "pane.agent_status_changed"
+command = ["node", "index.js"]

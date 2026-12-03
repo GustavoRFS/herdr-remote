@@ -1,0 +1,18 @@
+apply plugin: 'com.android.library'
+apply plugin: 'expo-module-gradle-plugin'
+
+expoModule {
+  canBePublished = false
+}
+
+group = 'dev.herdr.localmonitor'
+version = '1.0.0'
+
+android {
+  namespace 'dev.herdr.localmonitor'
+  defaultConfig { minSdkVersion 24 }
+}
+
+dependencies {
+  implementation 'androidx.core:core-ktx:1.15.0'
+}
