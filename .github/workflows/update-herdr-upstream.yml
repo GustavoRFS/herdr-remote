@@ -1,0 +1,33 @@
+name: Update Herdr upstream
+
+on:
+  schedule:
+    - cron: '23 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-upstream:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out app and upstream submodule
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Advance the Herdr submodule
+        shell: bash
+        run: |
+          git submodule update --remote --checkout upstream/herdr
+          if git diff --quiet -- upstream/herdr; then
+            echo "Herdr upstream is already current."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add upstream/herdr
+          git commit -m "chore: update Herdr upstream submodule"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
